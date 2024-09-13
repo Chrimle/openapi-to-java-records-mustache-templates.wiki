@@ -109,10 +109,13 @@ Since `openapi-generator-maven-plugin` uses [mustache](https://mustache.github.i
 </configuration>
 ```
 
+> [!NOTE]
+> The `execution.id`-column refers to the `id` of the `<execution>` in the [`pom.xml`](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/blob/main/pom.xml). Example, the standard is named `generate-standard`.
 
-| Option                   |  Default value | Description |
-|--------------------------|:-:|--|
-| `useEnumCaseInsensitive` |              `false`             | Adds a case-insensitive parse-method `fromValue(String)` to each Enum class, if `true`.      |
+
+| Option                   |  Default value | Description | `execution.id` |
+|--------------------------|:-:|--|:-:|
+| `useEnumCaseInsensitive` |              `false`             | Adds a case-insensitive parse-method `fromValue(String)` to each Enum class, if `true`.      | [`generate-useEnumCaseInsensitive`](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/blob/main/pom.xml#L125)
 | `useJakartaEe`           |                `false`             | Annotates fields with `@Nullable`/`@Nonnull`. Uses `@jakarta` if `true`, otherwise `@javax`. |
 
 > [!WARNING]
