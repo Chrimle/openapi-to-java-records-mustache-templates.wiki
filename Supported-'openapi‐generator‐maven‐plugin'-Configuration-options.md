@@ -119,7 +119,7 @@ Since `openapi-generator-maven-plugin` uses [mustache](https://mustache.github.i
 | `useJakartaEe`           |                `false`             | Annotates fields with `@Nullable`/`@Nonnull`. Uses `@jakarta` if `true`, otherwise `@javax`. |
 | `additionalModelTypeAnnotations` | `null` | Annotates generated Java records with given annotations. Separate with semi-colon. | [`additionalModelTypeAnnotations`](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/blob/main/pom.xml#L149) |
 | `additionalEnumTypeAnnotations` | `null` | Annotates generated Java enums with given annotations. Separate with semi-colon. | [`additionalEnumTypeAnnotations`](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/blob/main/pom.xml#L184) |
-| `serializableModel` | `false` | Adds a private constant field `serialVersionUID` set to `1L` | [`serializableModel`](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/blob/main/pom.xml#L174) |
+| `serializableModel` | `false` | Generated Java records implement `Serializable`, and has a private constant field `serialVersionUID` set to `1L`. | [`serializableModel`](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/blob/main/pom.xml#L174) |
 
 > [!WARNING]
 > Other `<configOptions>` not listed here may either be ignored, or may cause issues. Use with caution.
