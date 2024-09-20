@@ -120,6 +120,7 @@ Since `openapi-generator-maven-plugin` uses [mustache](https://mustache.github.i
 | `additionalModelTypeAnnotations` | `null` | Annotates generated Java records with given annotations. Separate with semi-colon. | [`additionalModelTypeAnnotations`](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/blob/main/pom.xml#L149) |
 | `additionalEnumTypeAnnotations` | `null` | Annotates generated Java enums with given annotations. Separate with semi-colon. | [`additionalEnumTypeAnnotations`](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/blob/main/pom.xml#L184) |
 | `serializableModel` | `false` | Generated Java records implement `Serializable`, and has a private constant field `serialVersionUID` set to `1L`. | [`serializableModel`](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/blob/main/pom.xml#L174) |
+| `generateBuilders` | `false` | Generates an inner class `Builder`, with builder methods to build the parent record class. Does not generate a shallow-copy method. | [`generateBuilders`](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/blob/main/pom.xml#L239) |
 
 > [!WARNING]
 > Other `<configOptions>` not listed here may either be ignored, or may cause issues. Use with caution.
