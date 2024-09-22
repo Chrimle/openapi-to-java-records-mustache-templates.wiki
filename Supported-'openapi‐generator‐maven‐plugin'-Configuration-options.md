@@ -115,7 +115,7 @@ Since `openapi-generator-maven-plugin` uses [mustache](https://mustache.github.i
 
 | Option                   |  Default value | Description | `execution.id` |
 |--------------------------|:-:|--|:-:|
-| `useEnumCaseInsensitive` |              `false`             | Adds a case-insensitive parse-method `fromValue(String)` to each Enum class, if `true`.      | [`generate-useEnumCaseInsensitive`](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/blob/main/pom.xml#L125)
+| `useEnumCaseInsensitive` |              `false`             | Adds a case-insensitive parse-method `fromValue(String)` to each Enum class, if `true`.      | [`useEnumCaseInsensitive`](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/blob/main/pom.xml#L125)
 | `useJakartaEe`           |                `false`             | Annotates fields with `@Nullable`/`@Nonnull`. Uses `@jakarta` if `true`, otherwise `@javax`. |
 | `additionalModelTypeAnnotations` | `null` | Annotates generated Java records with given annotations. Separate with semi-colon. | [`additionalModelTypeAnnotations`](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/blob/main/pom.xml#L149) |
 | `additionalEnumTypeAnnotations` | `null` | Annotates generated Java enums with given annotations. Separate with semi-colon. | [`additionalEnumTypeAnnotations`](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/blob/main/pom.xml#L184) |
