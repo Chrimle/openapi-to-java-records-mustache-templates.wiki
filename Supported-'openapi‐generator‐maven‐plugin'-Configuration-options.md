@@ -27,7 +27,8 @@ Since `openapi-generator-maven-plugin` uses [mustache](https://mustache.github.i
 | `groupId` |  :heavy_check_mark:    | :heavy_check_mark: | Not Applicable. |
 | `artifactId` |  :heavy_check_mark:    | :heavy_check_mark: | Not Applicable. |
 | `artifactVersion` |  :heavy_check_mark:    | :heavy_check_mark: | Not Applicable. |
-| `engine` | :x: | :exclamation: | Only supports `mustache` (default). |
+| `engine` | :x: | :exclamation: | Only `mustache` (default) is supported. |
+| `generatorName` | :x: | :exclamation: | Only `java` (default) is supported. |
 
 ## Remaining `<configuration>`-options
 > [!WARNING]
@@ -40,7 +41,6 @@ Since `openapi-generator-maven-plugin` uses [mustache](https://mustache.github.i
 | `inputSpecRootDirectory`          |                    |                    |                    |                                                                                |
 | `mergedFileName`                  |                    |                    |                    |                                                                                |
 | `language`                        |                    |                    |                    |                                                                                |
-| `generatorName`                   |                    |                    |                    |                                                                                |
 | `cleanupOutput`                   |                    |                    |                    |                                                                                |
 | `output`                          |                    |                    |                    |                                                                                |
 | `gitHost`                         |                    |                    |                    |                                                                                |
