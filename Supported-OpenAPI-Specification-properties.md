@@ -28,3 +28,4 @@ properties may be ignored, or may cause problems.
 |                                              |                                                  |     `number`      | Generates the field as `BigDecimal`.                                                                                   |
 |                                              |                                                  |     `object`      | Generates the field as an object. |
 |                                              |                                                  |     `string`      | Generates the field as `String`.                                                                                       |
+| `{schema}.properties.{property}.x-enum-descriptions` | Description of each enum constant.       |      `array`      | Generates JavaDocs for each enum constant. |
