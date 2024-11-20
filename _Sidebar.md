@@ -1,5 +1,5 @@
 # [[Home]]
-[[Terms & Definitions]]
-[[Semantic Versioning]]
+* [[Terms & Definitions]]
+* [[Semantic Versioning]]
 * [[Supported 'openapi‐generator‐maven‐plugin' Configuration options]]
 * [[Supported OpenAPI Specification properties]]
