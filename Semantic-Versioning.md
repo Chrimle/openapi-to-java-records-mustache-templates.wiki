@@ -52,3 +52,22 @@ The following **SHALL NOT** be considered part of the _Public API_:
   - :grey_question: Using properties prior to adding support **MAY** be considered
   - :x: Using unsupported properties **SHALL NOT** be considered
 
+## Exact definitions for Semantic Versioning
+### MAJOR
+When a _breaking_ change is made to the _Public API_. A change **SHALL** be considered a breaking change, if _any_ of the following are true:
+- Removal of functionality and/or behavior
+- Incompatible and/or non-backward compatible change to functionality and/or behavior
+  - This **SHALL** also apply to changes that **MAY** be incompatible in less common, _but expected_, scenarios
+- Any change requiring additional attention by users (Changes to licensing, etc.)
+
+### MINOR
+When new functionality is added, in a backward compatible way. A change SHALL be considered a minor change, if:
+- The change **SHALL NOT** fulfill any _major change_ conditions
+- The change **SHOULD** introduce new functionality and/or behavior
+
+### PATCH
+When a bug within an existing functionality or behavior is fixed, in a backward compatible way. A change **SHALL** be considered a patch change, if:
+- The change **SHALL NOT** fulfill any _major change_ conditions
+- The change **SHALL NOT** fulfill any _minor change_ conditions
+- The change **MAY** fix a bug to existing functionality and/or behavior
+- The change **MAY** be non-functional, and affects code formatting and/or documentation
