@@ -10,6 +10,10 @@ The described _Public API_ in the context of this project **SHALL** consider:
   - Identified by the license header in beginning of generated files
   - Including changes to functionality, behavior, documentation, and formatting
 - Project metadata in `pom.xml`
+> [!NOTE]
+> GitHub [Issues](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/issues) and [Pull Requests](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/pulls) **SHALL** be _labelled_ with a semantic version label (`MAJOR`, `MINOR` and `PATCH`) for:
+> - Any `feat` (Feature)
+> - Any `bug` (Bug Fix)
 
 ## What is not considered part of the Public API?
 The following **SHALL NOT** be considered part of the _Public API_:
@@ -20,6 +24,14 @@ The following **SHALL NOT** be considered part of the _Public API_:
   - `yaml` files located in `/src`
 - The `README`
 - Any and all files related to GitHub (GitHub Actions, GitHub Pages, GitHub Templates, etc.)
+> [!NOTE]
+> GitHub [Issues](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/issues) and [Pull Requests](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/pulls) **SHALL NOT** be _labelled_ with a semantic version label (`MAJOR`, `MINOR` and `PATCH`) for:
+> - Any `meta` (Meta change)
+> - Any `doc` (Documentation change)
+> - Any `test` (Test change)
+> - Any `dependencies` (Dependency Update)
+> - Any `github-pages` (GitHub Pages change)
+
 
 ## Exceptions & Limitations
 - ### Retrieving `.mustache` template files
