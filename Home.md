@@ -2,7 +2,10 @@ Welcome to the openapi-to-java-records-mustache-templates wiki!
 
 # F.A.Q
 - ### How is the semantic version determined?
-> Please refer to [[Semantic Versioning]].
+> Only changes made to `.mustache`-files and the generated `.java`-files are considered, **under strict conditions**.
+>
+> Source: [[Semantic Versioning]]<br/>
+> Updated: `2024-12-01`
 
 
 - ### What version of Java is supported?
