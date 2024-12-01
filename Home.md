@@ -2,24 +2,7 @@ Welcome to the openapi-to-java-records-mustache-templates wiki!
 
 # F.A.Q
 - ### How is the semantic version determined?
-> While trying to conform to [Semantic Versioning 2.0.0](https://semver.org/), there is a caveat about what is considered the _public API_. Namely, the `.mustache` files and the resulting generated `.java` files **are** part of the _public API_. However, the ways of retrieving the `.mustache` files, and how they are used in combination with `openapi-generator` configurations, may not always be considered. The following are scenarios that are **explicitly considered** when deciding semantic versioning:
-> - Retrieving `.mustache` files by importing the project as a dependency
->
->   This implies that by retrieving the `.mustache` files by downloading them manually, will **not** be considered. This is because there could be **no guarantees** that:
->   - All `.mustache` files are up-to-date and/or versioned correctly
->   - The `.mustache` files are present
->   - Unused `.mustache` files are removed and/or does not cause file conflicts
->   - No `.mustache` files have been modified or altered
->
-> - Using **all** `.mustache` files provided
->
->   This implies that by using only a subset of the provided `.mustache` files, there are too many unforeseen scenarios to be able to consider. Hence, the expectation is that **all** `.mustache` files are present and available when generating classes.
->
-> - Only using confirmed OpenAPI-properties or `openapi-generator` configurations
->  
->   This implies that by using properties or configurations that have **not** been confirmed to be supported, it is done at own risk, and is not considered.
->
->   **NOTE**: When adding support for new properties and/or configurations, there may be some consideration given to scenarios where the property/configuration was previously ignored.
+> Please refer to [[Semantic Versioning]].
 
 
 - ### What version of Java is supported?
