@@ -3,3 +3,4 @@
 * [[Semantic Versioning]]
 * [[Supported 'openapi‐generator‐maven‐plugin' Configuration options]]
 * [[Supported OpenAPI Specification properties]]
+* [[Walkthrough (Step-by-Step)]]
