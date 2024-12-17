@@ -4,7 +4,7 @@ This guide is intended to describe a step-by-step process of using the project. 
     * Set up a Project (Maven)
     * Define an OpenAPI Specification
     * Set up `openapi-generator-maven-plugin`
-2. Import `openapi-to-java-records-mustache-templates` as a dependency
+2. [Import `openapi-to-java-records-mustache-templates` as a dependency](#Import-`openapi-to-java-records-mustache-templates`-as-a-dependency)
 3. Using `maven-dependency-plugin` to unpack mustache templates
 4. Use mustache templates when generating classes
 5. Generate classes via `openapi-generator-maven-plugin`
