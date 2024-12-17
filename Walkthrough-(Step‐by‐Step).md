@@ -1,15 +1,15 @@
 # Table of Contents
 This guide is intended to describe a step-by-step process of using the project. It will cover the following:
-1. [Prerequisites](#Prerequisites) 
+1. [Prerequisites](#1-prerequisites) 
     * Set up a Project (Maven)
     * Define an OpenAPI Specification
     * Set up `openapi-generator-maven-plugin`
-2. [Import `openapi-to-java-records-mustache-templates` as a dependency](#Import-`openapi-to-java-records-mustache-templates`-as-a-dependency)
-3. Using `maven-dependency-plugin` to unpack mustache templates
-4. Use mustache templates when generating classes
-5. Generate classes via `openapi-generator-maven-plugin`
-6. Verifying generated classes
-7. Further customizations
+2. [Import `openapi-to-java-records-mustache-templates` as a dependency](#2-import-openapi-to-java-records-mustache-templates-as-a-dependency)
+3. [Using `maven-dependency-plugin` to unpack mustache templates](#3-using-maven-dependency-plugin-to-unpack-mustache-templates)
+4. [Use mustache templates when generating classes](#4-use-mustache-templates-when-generating-classes)
+5. [Generate classes via `openapi-generator-maven-plugin`](#5-generate-classes-via-openapi-generator-maven-plugin)
+6. [Verifying generated classes](#6-verifying-generated-classes)
+7. [Further customizations](#7-further-customizations)
 
 # 1. Prerequisites
 These will likely already be fulfilled, however, for verification/experimental purposes, minimal examples will be provided to fulfill the prerequisites.
