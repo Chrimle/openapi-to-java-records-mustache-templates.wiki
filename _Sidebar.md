@@ -1,5 +1,5 @@
 # [[Home]]
-* [[Walkthrough-(Step‐by‐Step)]]
+* [[Beginner Guide-(Step‐by‐Step)]]
 * [[Supported 'openapi‐generator‐maven‐plugin' Configuration options]]
 * [[Supported OpenAPI Specification properties]]
 * [[Terms & Definitions]]
