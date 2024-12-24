@@ -113,15 +113,15 @@ Since `openapi-generator-maven-plugin` uses [mustache](https://mustache.github.i
 > The `execution.id`-column refers to the `id` of the `<execution>` in the [`pom.xml`](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/blob/main/pom.xml). Example, the standard is named `generate-standard`.
 
 
-| Option                   |  Default value | Description | `execution.id` |
-|--------------------------|:-:|--|:-:|
-| `useBeanValidation` |              `false`             | Annotates record-fields with Bean Validation annotations (jakarta.validation.constraints)      | [`useBeanValidation`](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/blob/main/pom.xml#L125)
-| `useEnumCaseInsensitive` |              `false`             | Adds a case-insensitive parse-method `fromValue(String)` to each Enum class, if `true`.      | [`useEnumCaseInsensitive`](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/blob/main/pom.xml#L125) |
-| `useJakartaEe`           |                `false`             | Annotates fields with `@Nullable`/`@Nonnull`. Uses `@jakarta` if `true`, otherwise `@javax`. |
-| `additionalModelTypeAnnotations` | `null` | Annotates generated Java records with given annotations. Separate with semi-colon. | [`additionalModelTypeAnnotations`](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/blob/main/pom.xml#L149) |
-| `additionalEnumTypeAnnotations` | `null` | Annotates generated Java enums with given annotations. Separate with semi-colon. | [`additionalEnumTypeAnnotations`](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/blob/main/pom.xml#L184) |
-| `serializableModel` | `false` | Generated Java records implement `Serializable`, and has a private constant field `serialVersionUID` set to `1L`. | [`serializableModel`](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/blob/main/pom.xml#L174) |
-| `generateBuilders` | `false` | Generates an inner class `Builder`, with builder methods to build the parent record class. Does not generate a shallow-copy method. | [`generateBuilders`](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/blob/main/pom.xml#L239) |
+| Option                   |  Default value | Description | `execution.id` | Since Version |
+|--------------------------|:-:|--|:-:|:-:|
+| `useBeanValidation` |              `false`             | Annotates record-fields with Bean Validation annotations (jakarta.validation.constraints)      | [`useBeanValidation`](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/blob/main/pom.xml#L125)|
+| `useEnumCaseInsensitive` |              `false`             | Adds a case-insensitive parse-method `fromValue(String)` to each Enum class, if `true`.      | [`useEnumCaseInsensitive`](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/blob/main/pom.xml#L125) | [v1.3.0](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/releases/tag/v1.3.0)
+| `useJakartaEe`           |                `false`             | Annotates fields with `@Nullable`/`@Nonnull`. Uses `@jakarta` if `true`, otherwise `@javax`. | |
+| `additionalModelTypeAnnotations` | `null` | Annotates generated Java records with given annotations. Separate with semi-colon. | [`additionalModelTypeAnnotations`](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/blob/main/pom.xml#L149) | [v1.6.2](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/releases/tag/v1.6.2) |
+| `additionalEnumTypeAnnotations` | `null` | Annotates generated Java enums with given annotations. Separate with semi-colon. | [`additionalEnumTypeAnnotations`](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/blob/main/pom.xml#L184) | [v1.6.2](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/releases/tag/v1.6.2) | 
+| `serializableModel` | `false` | Generated Java records implement `Serializable`, and has a private constant field `serialVersionUID` set to `1L`. | [`serializableModel`](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/blob/main/pom.xml#L174) | [v1.6.2](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/releases/tag/v1.6.2) |
+| `generateBuilders` | `false` | Generates an inner class `Builder`, with builder methods to build the parent record class. Does not generate a shallow-copy method. | [`generateBuilders`](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/blob/main/pom.xml#L239) | [v1.7.0](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/releases/tag/v1.7.0) |
 
 > [!WARNING]
 > Other `<configOptions>` not listed here may either be ignored, or may cause issues. Use with caution.
