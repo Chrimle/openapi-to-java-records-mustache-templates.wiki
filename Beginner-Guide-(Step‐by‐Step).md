@@ -1,3 +1,6 @@
+> [!NOTE]
+> For an even easier example, refer to [the `tests` module](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/blob/main/tests/pom.xml#L109), which demonstrates exactly these steps described in this guide.
+
 # Table of Contents
 This guide is intended to describe a step-by-step process of using the project. It will cover the following:
 1. [Prerequisites](#1-prerequisites) 
