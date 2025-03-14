@@ -115,6 +115,7 @@ Since `openapi-generator-maven-plugin` uses [mustache](https://mustache.github.i
 
 | Option                   |  Default value | Description | `execution.id` | Since Version |
 |--------------------------|:-:|--|:-:|:-:|
+| `enumUnknownDefaultCase` | `false` | Adds an extra enum constant, which will be the default value returned from `fromValue(T value)` | [`useBeanValidation`](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/blob/main/pom.xml#L125)| [v2.7.0](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/releases/tag/v2.7.0) |
 | `useBeanValidation` |              `false`             | Annotates record-fields with Bean Validation annotations (jakarta.validation.constraints)      | [`useBeanValidation`](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/blob/main/pom.xml#L125)| [v1.8.0](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/releases/tag/v1.8.0) |
 | `useEnumCaseInsensitive` |              `false`             | Adds a case-insensitive parse-method `fromValue(String)` to each Enum class, if `true`.      | [`useEnumCaseInsensitive`](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/blob/main/pom.xml#L125) | [v1.3.0](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/releases/tag/v1.3.0)
 | `useJakartaEe`           |                `false`             | Annotates fields with `@Nullable`/`@Nonnull`. Uses `@jakarta` if `true`, otherwise `@javax`. | |
