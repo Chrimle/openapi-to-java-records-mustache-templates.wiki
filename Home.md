@@ -9,10 +9,10 @@ Welcome to the openapi-to-java-records-mustache-templates wiki!
 
 
 - ### What version of Java is supported?
-> Only JDK `17` has been confirmed, as it is used in testing.
+> JDK `17` and `21` have been confirmed, as they are used in testing.
 >
 > Source: [pom.xml#47](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/blob/main/pom.xml#L47)<br/>
-> Updated: `2024-09-26`
+> Updated: `2025-04-27`
 
 - ### What version of OpenAPI Specification is supported?
 > Only version `3.0.0` of OpenAPI Spec. has been confirmed, as it is used in testing.
@@ -21,10 +21,10 @@ Welcome to the openapi-to-java-records-mustache-templates wiki!
 > Updated: `2024-09-26`
 
 - ### What version of `openapi-generator-maven-plugin` is supported?
-> Only version `7.8.0` of `openapi-generator-maven-plugin` has been confirmed, as it is used in testing.
+> The latest version `7.12.0` of `openapi-generator-maven-plugin` has been confirmed, as it is used in testing.
 >
 > Source: [pom.xml#44](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/blob/main/pom.xml#L44)<br/>
-> Updated: `2024-09-26`
+> Updated: `2025-04-27`
 
 - ### Are generated classes formatted with any formatter?
 > Generated classes are **not** strictly formatted, but _closely_ resemble [google-java-format](https://github.com/google/google-java-format). However, due to the default `model.mustache`-template file, generated classes may have unused imports - which would not adhere to the format.
