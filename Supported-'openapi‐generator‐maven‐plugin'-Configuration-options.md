@@ -114,7 +114,7 @@ Since `openapi-generator-maven-plugin` uses [mustache](https://mustache.github.i
 
 
 | Option                   |  Default value | Description | Since Version |
-|--------------------------|:-:|--|:-:|:-:|
+|--------------------------|:-:|--|:-:|
 | `enumUnknownDefaultCase` | `false` | Adds an extra enum constant, which will be the default value returned from `fromValue(T value)` |  [v2.7.0](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/releases/tag/v2.7.0) |
 | `useBeanValidation` |              `false`             | Annotates record-fields with Bean Validation annotations (jakarta.validation.constraints)      | [v1.8.0](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/releases/tag/v1.8.0) |
 | `useEnumCaseInsensitive` |              `false`             | Adds a case-insensitive parse-method `fromValue(String)` to each Enum class, if `true`.      | [v1.3.0](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/releases/tag/v1.3.0)
