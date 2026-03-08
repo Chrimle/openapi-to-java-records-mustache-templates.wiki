@@ -23,8 +23,8 @@ Welcome to the openapi-to-java-records-mustache-templates wiki!
 - ### What version of `openapi-generator-maven-plugin` is supported?
 > Multiple versions are verified as part of the build and test phase.
 >
-> Source: [maven.yml#23](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/blob/main/.github/workflows/maven.yml#L26)<br/>
-> Updated: `2025-07-10`
+> Source: [maven.yml#26](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/blob/main/.github/workflows/maven.yml#L26)<br/>
+> Updated: `2026-03-08`
 
 - ### Are generated classes formatted with any formatter?
 > Generated classes are **not** strictly formatted, but _closely_ resemble [google-java-format](https://github.com/google/google-java-format). However, due to the default `model.mustache`-template file, generated classes may have unused imports - which would not adhere to the format.
