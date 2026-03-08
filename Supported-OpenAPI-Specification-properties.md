@@ -31,3 +31,4 @@ properties may be ignored, or may cause problems.
 | `{schema}.properties.{property}.x-enum-descriptions` | Description of each enum constant.       |      `array`      | Generates JavaDocs for each enum constant. |
 | `{schema}.x-class-extra-annotation` | Extra annotations of the class.     |      `array`      | Only supports `record` classes. Annotates classes with these annotations. The property can be set as a single string (for one annotation), or as a literal block `\|-` for multiple annotations. |
 | `{schema}.properties.{property}.x-field-extra-annotation` | Extra annotations of the field.     |      `array`      | Only supports fields. Annotates fields with these annotations. The property can be set as a single string (for one annotation), or as a literal block `\|-` for multiple annotations. |
+| `{schema}.x-implements` | Interfaces to Implement | `array` | Generates the `record`/`enum` with `implements` of the given Interface-classes. | 
