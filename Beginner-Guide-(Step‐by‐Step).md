@@ -116,7 +116,14 @@ As a suggestion, `maven-dependency-plugin` can be used to unpack the `.mustache`
                 <type>jar</type>
                 <overWrite>true</overWrite>
                 <outputDirectory>${project.basedir}/src/main/resources</outputDirectory>
-                <includes>**/*.mustache</includes>
+                <includes>
+                    templates/generateBuilders.mustache,
+                    templates/javadoc.mustache,
+                    templates/licenseInfo.mustache,
+                    templates/modelEnum.mustache,
+                    templates/pojo.mustache,
+                    templates/useBeanValidation.mustache
+                </includes>
               </artifactItem>
             </artifactItems>
           </configuration>
