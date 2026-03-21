@@ -34,6 +34,9 @@ Since `openapi-generator-maven-plugin` uses [mustache](https://mustache.github.i
 > [!WARNING]
 > The following options have not yet been evaluated, and may either be ignored or may cause issues. Use caution when using these options.
 
+<details>
+<summary>Click to Expand</summary>
+
 | Option                            |     Applicable     |      Checked       | Works as Designed  | Additional Comments                                                            |
 |-----------------------------------|:------------------:|:------------------:|:------------------:|--------------------------------------------------------------------------------|
 | `verbose`                         |                    |                    |                    |                                                                                |
@@ -97,6 +100,7 @@ Since `openapi-generator-maven-plugin` uses [mustache](https://mustache.github.i
 | `globalProperties`                |                    |                    |                    |                                                                                |
 | `configHelp`                      |                    |                    |                    |                                                                                |
 
+</details>
 
 ## Supported `<configOptions>`-options
 > [!TIP]
