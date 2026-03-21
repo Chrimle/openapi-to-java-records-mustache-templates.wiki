@@ -119,14 +119,14 @@ Since `openapi-generator-maven-plugin` uses [mustache](https://mustache.github.i
 
 | Option                   |  Default value | Description | Since Version |
 |--------------------------|:-:|--|:-:|
+| `additionalEnumTypeAnnotations` | `null` | Annotates generated Java enums with given annotations. Separate with semi-colon. | [v1.6.2](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/releases/tag/v1.6.2) | 
+| `additionalModelTypeAnnotations` | `null` | Annotates generated Java records with given annotations. Separate with semi-colon. | [v1.6.2](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/releases/tag/v1.6.2) |
 | `enumUnknownDefaultCase` | `false` | Adds an extra enum constant, which will be the default value returned from `fromValue(T value)` |  [v2.7.0](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/releases/tag/v2.7.0) |
+| `generateBuilders` | `false` | Generates an inner class `Builder`, with builder methods to build the parent record class. Does not generate a shallow-copy method. | [v1.7.0](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/releases/tag/v1.7.0) |
+| `serializableModel` | `false` | Generated Java records implement `Serializable`, and has a private constant field `serialVersionUID` set to `1L`. | [v1.6.2](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/releases/tag/v1.6.2) |
 | `useBeanValidation` |              `false`             | Annotates record-fields with Bean Validation annotations (jakarta.validation.constraints)      | [v1.8.0](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/releases/tag/v1.8.0) |
 | `useEnumCaseInsensitive` |              `false`             | Adds a case-insensitive parse-method `fromValue(String)` to each Enum class, if `true`.      | [v1.3.0](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/releases/tag/v1.3.0)
 | `useJakartaEe`           |                `false`             | Annotates fields with `@Nullable`/`@Nonnull`. Uses `@jakarta` if `true`, otherwise `@javax`. | |
-| `additionalModelTypeAnnotations` | `null` | Annotates generated Java records with given annotations. Separate with semi-colon. | [v1.6.2](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/releases/tag/v1.6.2) |
-| `additionalEnumTypeAnnotations` | `null` | Annotates generated Java enums with given annotations. Separate with semi-colon. | [v1.6.2](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/releases/tag/v1.6.2) | 
-| `serializableModel` | `false` | Generated Java records implement `Serializable`, and has a private constant field `serialVersionUID` set to `1L`. | [v1.6.2](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/releases/tag/v1.6.2) |
-| `generateBuilders` | `false` | Generates an inner class `Builder`, with builder methods to build the parent record class. Does not generate a shallow-copy method. | [v1.7.0](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/releases/tag/v1.7.0) |
 
 > [!WARNING]
 > Other `<configOptions>` not listed here may either be ignored, or may cause issues. Use with caution.
