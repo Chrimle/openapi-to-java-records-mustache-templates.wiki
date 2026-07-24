@@ -1,6 +1,6 @@
-The plugin [`openapi-generator-maven-plugin`](https://github.com/OpenAPITools/openapi-generator/blob/master/modules/openapi-generator-maven-plugin/README.md) has various configurations, `<configuration>`, which will affect _what_ will be generated and _how_ it will be generated.
+The [`openapi-generator`](https://github.com/openapitools/openapi-generator) has various configurations, `<configuration>`, which will affect _what_ will be generated and _how_ it will be generated.
 
-Since `openapi-generator-maven-plugin` uses [mustache](https://mustache.github.io/) to generate classes, overriding these mustache templates may result in classes being generated incorrectly, or not at all. Because of this, the following table will describe which configurations are supported, are inapplicable or are known to cause issues.
+Since `openapi-generator` uses [mustache](https://mustache.github.io/) to generate classes, overriding these mustache templates may result in classes being generated incorrectly, or not at all. Because of this, the following table will describe which configurations are supported, are inapplicable or are known to cause issues.
 
 > [!IMPORTANT]
 > This list of `<configuration>`-options are sourced from [openapi-generator-maven-plugin/README.md](https://github.com/OpenAPITools/openapi-generator/blob/master/modules/openapi-generator-maven-plugin/README.md), and may not always be up-to-date. For this reason, please refer to the original source for the detailed description of each option. The version being used can be found in the [`pom.xml`-file](https://github.com/Chrimle/openapi-to-java-records-mustache-templates/blob/main/pom.xml).
@@ -21,14 +21,14 @@ Since `openapi-generator-maven-plugin` uses [mustache](https://mustache.github.i
 | `modelPackage`                    |    :heavy_check_mark:    | :heavy_check_mark: |                                                                                |                      |                    |                                                                                |
 | `modelNamePrefix`                 |    :heavy_check_mark:    | :heavy_check_mark: |                                                                                |
 | `modelNameSuffix`                 |    :heavy_check_mark:    | :heavy_check_mark: |                                                                                |
-| `library`                         | :heavy_exclamation_mark: |        :heavy_exclamation_mark:         | Planned to support `okhttp-gson` (default) and `webclient`                     |
-| `configOptions`                   | :heavy_exclamation_mark: |        :heavy_exclamation_mark:         | Planned to support `configOptions` for `okhttp-gson` (default) and `webclient` |
-| `templateDirectory` |  :heavy_check_mark:    | :heavy_check_mark: | Not Applicable. |
-| `groupId` |  :heavy_check_mark:    | :heavy_check_mark: | Not Applicable. |
-| `artifactId` |  :heavy_check_mark:    | :heavy_check_mark: | Not Applicable. |
-| `artifactVersion` |  :heavy_check_mark:    | :heavy_check_mark: | Not Applicable. |
+| `library`                         | :heavy_exclamation_mark: |        :heavy_exclamation_mark:         | `okhttp-gson` (default)<br/>`webclient`<br/>`spring-boot` (preview)                     |
+| `configOptions`                   | :heavy_exclamation_mark: |        :heavy_exclamation_mark:         | See the supported `configOptions` below |
+| `templateDirectory` |  :heavy_check_mark:    | :heavy_check_mark: |  |
+| `groupId` |  :heavy_check_mark:    | :heavy_check_mark: |  |
+| `artifactId` |  :heavy_check_mark:    | :heavy_check_mark: |  |
+| `artifactVersion` |  :heavy_check_mark:    | :heavy_check_mark: |  |
 | `engine` | :x: | :exclamation: | Only `mustache` (default) is supported. |
-| `generatorName` | :x: | :exclamation: | Only `java` (default) is supported. |
+| `generatorName` | :exclamation: | :exclamation: | `java` (default) <br/>`spring` (preview)|
 
 ## Remaining `<configuration>`-options
 > [!WARNING]
